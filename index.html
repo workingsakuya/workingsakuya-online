@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#100d0d">
+  <title>Working Sakuya — port de dos pantallas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="console" aria-label="Working Sakuya">
+    <section class="game-screen" aria-label="Pantalla del juego">
+      <img class="frame-art" src="assets/framesbotones.png" alt="">
+      <video id="movie" playsinline autoplay muted preload="auto" aria-label="Vídeo de la escena"></video>
+      <div id="left-choices" class="side-choices side-left" aria-label="Carpetas 1 a 8"></div>
+      <div id="right-choices" class="side-choices side-right" aria-label="Carpetas 1 a 8"></div>
+      <div id="intro-start" class="intro-start" hidden>
+        <button id="start" type="button">START</button>
+      </div>
+      <div id="status" class="status" aria-live="polite">Cargando intro…</div>
+    </section>
+
+    <section class="touch-screen" aria-label="Selección de carpeta y escena">
+      <header class="touch-heading">
+        <span id="scene-heading">Elige una carpeta (1–8)</span>
+        <span id="scene-count">—</span>
+      </header>
+      <div id="touch-choices" class="touch-choices" aria-label="Escenas disponibles"></div>
+      <div class="touch-footer">
+        <button id="start-small" type="button">START</button>
+        <span>Elige carpeta 1–8 y después una escena</span>
+      </div>
+    </section>
+  </main>
+  <audio id="music" src="assets/ws.mp3" loop preload="auto"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
